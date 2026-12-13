@@ -13,6 +13,8 @@ python3 csv_dedupe_lite.py profile contacts.csv
 - Auto-detects delimiter (comma, semicolon, tab, pipe) and encoding (UTF-8, BOM, cp1252, latin-1).
 - Need Python? Download from https://www.python.org/downloads/ (Windows: tick "Add python.exe to PATH", and type `py` instead of `python3`).
 
+Tutorials: https://cmsjhlabs.github.io/ (remove duplicates, fix dates, merge CSVs)
+
 ## Want more?
 
 The full **CSV & Excel Cleanup Toolkit** adds merge, join (VLOOKUP-style), date fixing (mixed formats, day-first), clean-up (spaces, curly quotes, phone/email), split, convert CSV/Excel, Excel support and a step-by-step guide:
